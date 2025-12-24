@@ -1,0 +1,98 @@
+@import "custom-variables";
+
+// listview
+.mx-listview {
+
+    & > ul {
+
+        & > li {
+
+            &.selected {
+                background-color: $grid-bg-selected !important;
+                color: $grid-selected-color !important;
+            }
+        }
+    }
+}
+
+.mx-datagrid {
+    table {
+            &.selected td,
+            &.selected:hover td {
+                color: $grid-selected-color;
+                background-color: $grid-bg-selected !important;
+            }
+        }
+    }
+
+// copied from widget datagrid 2
+.widget-datagrid {
+    &.widget-datagrid-selection-method-click {
+        .tr.tr-selected .td {
+            color: white;
+            background-color: $grid-bg-selected !important;
+            //background-color: $grid-selected-row-background;
+        }
+    }
+}
+
+//== Phone specific
+/*-------------------------------------------------------------------------------------------------------------------//
+.profile-phone .mx-listview {
+    .mx-listview-searchbar {
+        margin-bottom: 3px;
+        background: #FFFFFF;
+        box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.14);
+
+        input {
+            padding: 14px 15px;
+            color: #555555;
+            border-style: none;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        .btn {
+            padding: 14px 15px;
+            color: inherit;
+            border-style: none;
+        }
+    }
+
+    & > ul > li {
+        &:first-child {
+            border-top: none;
+        }
+    }
+}
+
+//== Phone specific
+//-------------------------------------------------------------------------------------------------------------------//
+.profile-phone .mx-listview {
+    .mx-listview-searchbar {
+        margin-bottom: 3px;
+        background: #FFFFFF;
+        box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.14);
+
+        input {
+            padding: 14px 15px;
+            color: #555555;
+            border-style: none;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        .btn {
+            padding: 14px 15px;
+            color: inherit;
+            border-style: none;
+        }
+    }
+
+    & > ul > li {
+        &:first-child {
+            border-top: none;
+        }
+    }
+}*/
+

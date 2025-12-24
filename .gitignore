@@ -1,0 +1,178 @@
+
+#
+# The following was added while migrating this app from SVN to Git
+#
+/**/node_modules/
+!/javascriptsource/**/node_modules/
+/*.launch
+/.classpath
+/.mendix-cache/
+/.project
+/deployment/
+/javasource/*/proxies/
+/javasource/system/
+/modeler-merge-marker
+/nativemobile/builds
+/packages/
+/project-settings.user.json
+/releases/
+*.mpr.lock
+*.mpr.bak
+/vendorlib/temp/
+.DS_Store
+
+# /
+/﻿modeler-merge-marker
+/.mendix-cache
+/Litams.mpr.lock
+/Litams.mpr.bak
+/.project
+/.classpath
+/deployment
+/Litams_main.launch
+/Litams_branch_Hunter.launch
+/Litams_branch_Jerome.launch
+/Litams_branch_Thijs.launch
+/Litams_branch_GeitenBelang.launch
+/Litams_branch_Bob.launch
+/Litams_branch_ThijsNew.launch
+/Litams_branch_Offline.launch
+/Litams_branch_bob_2.launch
+/Litams_branch_bob.launch
+/Litams_branch_Feedback.launch
+/modeler-merge-marker
+/packages
+/Litams_branch_Bob_2.launch
+/Litams_branch_AccordatielijstUpdate.launch
+/Litams_branch_Diarymaster.launch
+/Litams_branch_DiaryMaster2.launch
+/Litams_DairyMaster3.launch
+/Litams_branch_FacturatieFix.launch
+/Litams_test_tabs_verbouwen.launch
+/Litams_branch_Marick_24012019.launch
+/Litams_branch_CustomBuild2.launch
+/*.launch
+/releases
+/project-settings.user.json
+
+# /javasource/atlas_core/
+/javasource/atlas_core/proxies
+
+# /javasource/atlas_web_content/
+/javasource/atlas_web_content/proxies
+
+# /javasource/atriumwebservices/
+/javasource/atriumwebservices/proxies
+
+# /javasource/communitycommons/
+/javasource/communitycommons/proxies
+
+# /javasource/coreaccounts/
+/javasource/coreaccounts/proxies
+
+# /javasource/corebedrijven/
+/javasource/corebedrijven/proxies
+
+# /javasource/corebehandelingen/
+/javasource/corebehandelingen/proxies
+
+# /javasource/coredieren/
+/javasource/coredieren/proxies
+
+# /javasource/corehelper/
+/javasource/corehelper/proxies
+
+# /javasource/coretransport/
+/javasource/coretransport/proxies
+
+# /javasource/countriesv5/
+/javasource/countriesv5/proxies
+
+# /javasource/datawidgets/
+/javasource/datawidgets/proxies
+
+# /javasource/deleteobjectjavascriptaction/
+/javasource/deleteobjectjavascriptaction/proxies
+
+# /javasource/encryption/
+/javasource/encryption/proxies
+
+# /javasource/excelimporter/
+/javasource/excelimporter/proxies
+
+# /javasource/inr/
+/javasource/inr/proxies
+
+# /javasource/integrationexternalparty/
+/javasource/integrationexternalparty/proxies
+
+# /javasource/integrationgddierplusapi/
+/javasource/integrationgddierplusapi/proxies
+
+# /javasource/integrationidrmeldservice/
+/javasource/integrationidrmeldservice/proxies
+
+# /javasource/integrationir/
+/javasource/integrationir/proxies
+
+# /javasource/integrationzlogin/
+/javasource/integrationzlogin/proxies
+
+# /javasource/librarylogging/
+/javasource/librarylogging/proxies
+
+# /javasource/loglib/
+/javasource/loglib/proxies
+
+# /javasource/managementinformatie/
+/javasource/managementinformatie/proxies
+
+# /javasource/migrationhelper/
+/javasource/migrationhelper/proxies
+
+# /javasource/mxmodelreflection/
+/javasource/mxmodelreflection/proxies
+
+# /javasource/nanoflowcommons/
+/javasource/nanoflowcommons/proxies
+
+# /javasource/nativemobileresources/
+/javasource/nativemobileresources/proxies
+
+# /javasource/oauth/
+/javasource/oauth/proxies
+
+# /javasource/objecthandling/
+/javasource/objecthandling/proxies
+
+# /javasource/oidc/
+/javasource/oidc/proxies
+
+# /javasource/sftp/
+/javasource/sftp/proxies
+
+# /javasource/unittesting/
+/javasource/unittesting/proxies
+
+# /javasource/uxadministrator/
+/javasource/uxadministrator/proxies
+
+# /javasource/uxmobile/
+/javasource/uxmobile/proxies
+
+# /javasource/uxwebapp/
+/javasource/uxwebapp/proxies
+
+# /javasource/webactions/
+/javasource/webactions/proxies
+
+# /nativemobile/
+/nativemobile/builds
+
+# /userlib/
+/userlib/node_modules
+/litams.mpr.bak
+/litams.mpr.lock
+/nativemobile/builds/
+/.svn/
+/mprcontents/mprjournal*

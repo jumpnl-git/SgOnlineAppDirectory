@@ -1,0 +1,22 @@
+.layout-atlas .mx-scrollcontainer-left.region-sidebar {
+
+    background-color: #D0E5F8 !important;
+
+    .navbar-inner ul li {
+
+        a::before {
+            height: 48px;
+            width: 8px;
+            border-radius: 10px;
+            background-color: #D0E5F8;
+            left: -10px;
+            position: absolute;
+            content: "";
+        }
+
+        a.active::before {
+            background-color: $brand-primary;
+        }
+
+    }
+}

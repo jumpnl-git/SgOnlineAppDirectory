@@ -1,0 +1,130 @@
+@import '../styles/web/sass/core/_variables';
+@import '../styles/web/sass/app/_custom-variables';
+@import '../styles/web/sass/app/_custom';
+
+.layout-atlas .mx-scrollcontainer-left.region-sidebar {
+
+    font-size: 14px;
+
+    .navbar-inner ul li {
+
+        padding: 5px 0;
+
+        a {
+            padding: 0 !important;
+            height: 42px !important;
+
+            > img {
+                margin-left: 12px;
+            }
+        }
+
+        a::before {
+            height: 42px;
+            width: 8px;
+            border-radius: 10px;
+            background-color: #D0E5F8;
+            content: "";
+        }
+
+        a.active::before {
+            background-color: $brand-primary;
+        }
+
+        a.active:hover {
+            background-color: #EDF6FD;
+        }
+
+        ul {
+            margin-left: 20px;
+            background-color: #FFF !important;
+        
+            li {
+                
+                 background-color: #FFF !important;
+                 font-size: 14px;
+                
+        
+                padding: 2px 0;
+
+                a {
+                    padding-left: 0 !important;
+                    height: 30px !important;
+                    background-color: #FFF !important;   
+                    color: $brand-primary;  
+                    /* Display flex om de nested ::before te laten werken in een ::before element */
+                    display: flex;
+                    align-items: center;  
+                }
+
+                a:hover {
+                    background-color: #EDF6FD !important;
+                }
+                
+                a.active:hover {
+                    background-color: #EDF6FD !important;
+                }
+
+                a::before {
+                    margin-right: 10px;
+                    height: 30px;
+                    width: 5px;
+                    border-radius: 10px;
+                    background-color: #D0E5F8;
+                    content: "";
+                }
+
+                a.active::before {
+                    background-color: $brand-primary;
+                }
+
+                
+            }
+        }
+
+    }
+}
+
+.layout-atlas-responsive .region-sidebar .mx-scrollcontainer-wrapper .mx-navigationtree
+  .navbar-inner > ul > li > a > .glyphicon,
+.layout-atlas-responsive-default .region-sidebar .mx-scrollcontainer-wrapper .mx-navigationtree
+  .navbar-inner > ul > li > a > .glyphicon {
+  margin-right: 5px;
+  margin-left: 5px;
+  font-size: 14px;
+  width: 28px;
+  height: 28px;
+}
+
+.mx-calendar .mx-calendar-day-selected, .mx-calendar .mx-calendar-day-selected:hover {
+
+    color: #D0E5F8 !important;
+}
+
+.input-icon-wrapper {
+	position: relative;
+
+    input {
+        padding-right: 32px;
+    }
+
+	.input-icon {
+		position: absolute;
+		bottom: 8px;
+		right: 12px;
+	}
+}
+
+.card {
+    box-shadow: 0px 0px 13px -3px rgba(0,0,0,0.125);
+}
+
+.table {
+    .th, .td {
+        padding: 15px 8px !important;
+    }
+
+    .th .column-header svg {
+        margin-left: 4px;
+    }
+}
